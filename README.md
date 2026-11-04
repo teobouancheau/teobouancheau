@@ -6,7 +6,7 @@
 
 **AI harnesses · Agent orchestration · MCP servers · Custom software · Team AI training**
 
-[Work with me](https://stellarwind.io) · [Newsletter](https://stellarwind.ai/newsletter/subscribe) · [LinkedIn](https://www.linkedin.com/in/teo-bouancheau) · [X](https://x.com/TeoBouancheau)
+[Work with me](https://teobouancheau.com) · [Newsletter](https://stellarwind.ai/newsletter/subscribe) · [LinkedIn](https://www.linkedin.com/in/teo-bouancheau) · [X](https://x.com/TeoBouancheau)
 
 </div>
 
@@ -163,7 +163,7 @@ Remote, end to end.
 
 ### Something to automate, build, or ship?
 
-[**Start your project →**](https://stellarwind.io)
+[**Start your project →**](https://teobouancheau.com)
 
 [LinkedIn](https://www.linkedin.com/in/teo-bouancheau) · [X](https://x.com/TeoBouancheau)
 
