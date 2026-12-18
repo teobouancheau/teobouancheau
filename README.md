@@ -16,7 +16,7 @@ One person accountable for scoping, building, and shipping, instead of a hand-of
 
 Then I train the teams who inherit the systems. Shipping the tool is half the work.
 
-**2,600+ npm downloads · 4 open source projects · Founder of [Stellarwind](https://stellarwind.io)**
+**4,200+ npm downloads · 4 open source projects · Founder of [Stellarwind](https://stellarwind.io)**
 
 ---
 
@@ -63,7 +63,7 @@ Then I train the teams who inherit the systems. Shipping the tool is half the wo
 
 MCP server that extracts and manages YouTube video knowledge.
 
-- **2,100+ downloads** on [npm](https://www.npmjs.com/package/youtube-knowledge-mcp)
+- **3,400+ downloads** on [npm](https://www.npmjs.com/package/youtube-knowledge-mcp)
 - Transcripts, chapters, comments, and searchable knowledge bases
 - Works with Claude Desktop, Claude Code, and Cursor
 - Built in TypeScript
@@ -72,7 +72,7 @@ MCP server that extracts and manages YouTube video knowledge.
 
 n8n community nodes for CalDAV calendars.
 
-- **230+ downloads** on [npm](https://www.npmjs.com/package/@teobouancheau/n8n-nodes-caldav)
+- **400+ downloads** on [npm](https://www.npmjs.com/package/@teobouancheau/n8n-nodes-caldav)
 - Events, tasks, free/busy, and a polling trigger
 - Works with Apple iCloud, Google, Nextcloud, Fastmail, Radicale, Baikal, and any RFC 4791 server
 - Built in TypeScript
@@ -81,7 +81,7 @@ n8n community nodes for CalDAV calendars.
 
 MCP server for the TIDAL music streaming API.
 
-- **240+ downloads** on [npm](https://www.npmjs.com/package/tidal-mcp)
+- **300+ downloads** on [npm](https://www.npmjs.com/package/tidal-mcp)
 - Built in TypeScript
 
 ### [tokenstunt](https://github.com/teobouancheau/tokenstunt)
