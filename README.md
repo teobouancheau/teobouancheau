@@ -16,7 +16,7 @@ One person accountable for scoping, building, and shipping, instead of a hand-of
 
 Then I train the teams who inherit the systems. Shipping the tool is half the work.
 
-**4,200+ npm downloads · 4 open source projects · Founder of [Stellarwind](https://stellarwind.io)**
+**4,200+ npm downloads · 3 open source projects · Founder of [Stellarwind](https://stellarwind.io)**
 
 ---
 
@@ -83,14 +83,6 @@ MCP server for the TIDAL music streaming API.
 
 - **300+ downloads** on [npm](https://www.npmjs.com/package/tidal-mcp)
 - Built in TypeScript
-
-### [tokenstunt](https://github.com/teobouancheau/tokenstunt)
-
-Agentic plugin that cuts token consumption and accelerates development.
-
-- Semantic code indexing and symbol-level retrieval
-- Built in Rust
-- Integrates with Claude Code
 
 ---
 
