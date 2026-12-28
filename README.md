@@ -16,7 +16,7 @@ One person accountable for scoping, building, and shipping, instead of a hand-of
 
 Then I train the teams who inherit the systems. Shipping the tool is half the work.
 
-**4,200+ npm downloads · 3 open source projects · Founder of [Stellarwind](https://stellarwind.io)**
+**4,700+ npm downloads · 3 open source projects · Founder of [Stellarwind](https://stellarwind.io)**
 
 ---
 
@@ -63,7 +63,7 @@ Then I train the teams who inherit the systems. Shipping the tool is half the wo
 
 MCP server that extracts and manages YouTube video knowledge.
 
-- **3,400+ downloads** on [npm](https://www.npmjs.com/package/youtube-knowledge-mcp)
+- **3,900+ downloads** on [npm](https://www.npmjs.com/package/youtube-knowledge-mcp)
 - Transcripts, chapters, comments, and searchable knowledge bases
 - Works with Claude Desktop, Claude Code, and Cursor
 - Built in TypeScript
