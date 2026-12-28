@@ -94,7 +94,7 @@ MCP server for the TIDAL music streaming API.
 | **Speech and voice** | OpenAI Whisper, ElevenLabs, Fish Audio |
 | **Automation** | Agentic workflows, n8n, workflow orchestration, web scraping, data extraction, API integration, webhooks, event-driven pipelines |
 | **Frontend** | TypeScript, React, Next.js, Vite, Tailwind CSS, shadcn/ui, Motion |
-| **Backend** | Node.js, Python, FastAPI, Rust, PostgreSQL, Neon, Supabase, Payload CMS, Cloudflare Workers, REST and API design |
+| **Backend** | Node.js, Python, FastAPI, Rust, PostgreSQL, Neon, Supabase, Firebase, Payload CMS, Cloudflare Workers, REST and API design |
 | **Mobile** | Swift, SwiftUI, SwiftData, React Native, Flutter |
 | **Desktop** | Tauri, Electron, Rust, cross-platform apps for macOS, Windows, and Linux |
 | **DevOps** | Docker, Vercel, Hetzner, Coolify, CI/CD |
