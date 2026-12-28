@@ -12,9 +12,9 @@
 
 I design, build, and deploy AI systems, automation, and custom software for founders, CEOs, and operators. Strategy to production, end to end.
 
-One person accountable for scoping, building, and shipping, instead of a hand-off between a strategist and an implementer.
+One person accountable for scoping, building, and launching, instead of a hand-off between a strategist and an implementer.
 
-Then I train the teams who inherit the systems. Shipping the tool is half the work.
+Then I train the teams who inherit the systems. Launching the tool is half the work.
 
 **4,700+ npm downloads · 3 open source projects · Founder of [Stellarwind](https://stellarwind.io)**
 
@@ -37,7 +37,7 @@ Then I train the teams who inherit the systems. Shipping the tool is half the wo
 **Custom software and SaaS products**
 
 - Full-stack products from interface to infrastructure
-- Hosted, shipped, and maintained, not prototyped and abandoned
+- Hosted, launched, and maintained, not prototyped and abandoned
 
 **Native and desktop apps**
 
@@ -66,7 +66,6 @@ MCP server that extracts and manages YouTube video knowledge.
 - **3,900+ downloads** on [npm](https://www.npmjs.com/package/youtube-knowledge-mcp)
 - Transcripts, chapters, comments, and searchable knowledge bases
 - Works with Claude Desktop, Claude Code, and Cursor
-- Built in TypeScript
 
 ### [n8n-nodes-caldav](https://github.com/teobouancheau/n8n-nodes-caldav)
 
@@ -75,14 +74,12 @@ n8n community nodes for CalDAV calendars.
 - **400+ downloads** on [npm](https://www.npmjs.com/package/@teobouancheau/n8n-nodes-caldav)
 - Events, tasks, free/busy, and a polling trigger
 - Works with Apple iCloud, Google, Nextcloud, Fastmail, Radicale, Baikal, and any RFC 4791 server
-- Built in TypeScript
 
 ### [tidal-mcp](https://github.com/teobouancheau/tidal-mcp)
 
 MCP server for the TIDAL music streaming API.
 
 - **300+ downloads** on [npm](https://www.npmjs.com/package/tidal-mcp)
-- Built in TypeScript
 
 ---
 
@@ -111,7 +108,7 @@ MCP server for the TIDAL music streaming API.
 - Validate every input at the boundary with typed schemas.
 - Never hardcode. Enums, constants, and generated types instead of magic strings.
 - Rate limit every auth, generation, and write endpoint.
-- Ship production ready. No TODOs left behind, no placeholders.
+- Launch production ready. No TODOs left behind, no placeholders.
 
 ---
 
@@ -121,7 +118,7 @@ Business owners, CEOs, agency owners, founders and operators.
 
 The common thread: a process that is costing hours every week, and a need to replace it with something that runs on its own, is documented, and can be extended in two years instead of rewritten.
 
-I have shipped AI systems into real estate brokerages, relocation agencies, and commercial real estate firms through Stellarwind. The same patterns apply anywhere operations outgrow spreadsheets and manual follow-up.
+I have launched AI systems into real estate brokerages, relocation agencies, and commercial real estate firms through Stellarwind. The same patterns apply anywhere operations outgrow spreadsheets and manual follow-up.
 
 ---
 
@@ -153,7 +150,7 @@ Remote, end to end.
 
 <div align="center">
 
-### Something to automate, build, or ship?
+### Something to automate, build, or launch?
 
 [**Start your project →**](https://teobouancheau.com)
 
