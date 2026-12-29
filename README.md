@@ -1,12 +1,17 @@
 <div align="center">
 
-# Teo Bouancheau
-
-### AI & Software Engineer · Automation Consultant
+<p>
+<a href="https://teobouancheau.com">
+<picture>
+<source media="(max-width: 544px), (min-width: 768px) and (max-width: 860px)" srcset="assets/banner-narrow.png">
+<img src="assets/banner-wide.png" width="100%" alt="Teo Bouancheau, AI and software engineer: agents, MCP servers, automation. Portrait on the dot rings of teobouancheau.com, with LinkedIn, X, Instagram and YouTube.">
+</picture>
+</a>
+</p>
 
 **AI harnesses · Agent orchestration · MCP servers · Custom software · Team AI training**
 
-[Work with me](https://teobouancheau.com) · [Newsletter](https://stellarwind.ai/newsletter/subscribe) · [LinkedIn](https://www.linkedin.com/in/teo-bouancheau) · [X](https://x.com/TeoBouancheau)
+[Work with me](https://teobouancheau.com) · [Newsletter](https://stellarwind.ai/newsletter/subscribe) · [LinkedIn](https://www.linkedin.com/in/teo-bouancheau) · [X](https://x.com/TeoBouancheau) · [Instagram](https://instagram.com/teo.bouancheau) · [YouTube](https://www.youtube.com/@TeoBouancheau)
 
 </div>
 
