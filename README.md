@@ -9,8 +9,6 @@
 </a>
 </p>
 
-**AI harnesses · Agent orchestration · MCP servers · Custom software · Team AI training**
-
 [Work with me](https://teobouancheau.com) · [Newsletter](https://stellarwind.ai/newsletter/subscribe) · [LinkedIn](https://www.linkedin.com/in/teo-bouancheau) · [X](https://x.com/TeoBouancheau) · [Instagram](https://instagram.com/teo.bouancheau) · [YouTube](https://www.youtube.com/@TeoBouancheau)
 
 </div>
